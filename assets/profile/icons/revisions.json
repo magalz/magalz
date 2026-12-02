@@ -1,0 +1,227 @@
+{
+  "sources": {
+    "devicon": {
+      "repo": "devicons/devicon",
+      "branch": "master",
+      "sha": "32fe1d3b3f36ad11f90ab94f7db59738139c2bf6",
+      "license": "MIT",
+      "licenseFile": "DEVICON-LICENSE.txt"
+    },
+    "lobe": {
+      "repo": "lobehub/lobe-icons",
+      "branch": "master",
+      "sha": "5034719d101444e1e5931831bdc1a858c9111f8a",
+      "license": "MIT",
+      "licenseFile": "LOBE-ICONS-LICENSE.txt"
+    },
+    "simple": {
+      "repo": "simple-icons/simple-icons",
+      "branch": "develop",
+      "sha": "94f1d4f0b5290f62551268b1283b5a120c135763",
+      "license": "CC0-1.0",
+      "licenseFile": "SIMPLE-ICONS-LICENSE.txt"
+    }
+  },
+  "icons": {
+    "go": {
+      "file": "go.svg",
+      "source": "devicon",
+      "upstreamPath": "icons/go/go-original-wordmark.svg",
+      "sha256": "d0400ee3d76ee43fa45e84a3b38b5710a9674969eb71af9d5bb59ed7916a3225",
+      "bytes": 1866,
+      "viewBox": "0 0 128 128"
+    },
+    "typescript": {
+      "file": "typescript.svg",
+      "source": "devicon",
+      "upstreamPath": "icons/typescript/typescript-original.svg",
+      "sha256": "c9191199f4049920c2fc19035b8a6664f37f4689fcd9e8434e786097e78863f0",
+      "bytes": 943,
+      "viewBox": "0 0 128 128"
+    },
+    "javascript": {
+      "file": "javascript.svg",
+      "source": "devicon",
+      "upstreamPath": "icons/javascript/javascript-original.svg",
+      "sha256": "0656ff65fc8eeacda5c78d7f9ffe91ec1eb919db64f56e0b7dcd460af4bbd36c",
+      "bytes": 1144,
+      "viewBox": "0 0 128 128"
+    },
+    "nodejs": {
+      "file": "nodejs.svg",
+      "source": "devicon",
+      "upstreamPath": "icons/nodejs/nodejs-original.svg",
+      "sha256": "3218687c5ea24a4d4c0a33dc5c287da38c33a72dcfe9382469d7ce4e0bf661fb",
+      "bytes": 1806,
+      "viewBox": "0 0 128 128"
+    },
+    "python": {
+      "file": "python.svg",
+      "source": "devicon",
+      "upstreamPath": "icons/python/python-original.svg",
+      "sha256": "71493b4a732f0532b3a03a7a95da3ee11a65766367c8303b901ffbe7bf91a3a2",
+      "bytes": 2300,
+      "viewBox": "0 0 128 128"
+    },
+    "kotlin": {
+      "file": "kotlin.svg",
+      "source": "devicon",
+      "upstreamPath": "icons/kotlin/kotlin-original.svg",
+      "sha256": "5053c2e1288582d1ac2cfc1e807eabb7f6059b1aa2f7d04e5cf00063682a2cbe",
+      "bytes": 502,
+      "viewBox": "0 0 128 128"
+    },
+    "cplusplus": {
+      "file": "cplusplus.svg",
+      "source": "devicon",
+      "upstreamPath": "icons/cplusplus/cplusplus-original.svg",
+      "sha256": "7ff8253551235e3a6b002a7c2bd6e3190d85113a64fcb40f2254473caeb025d4",
+      "bytes": 1143,
+      "viewBox": "0 0 128 128"
+    },
+    "rust": {
+      "file": "rust.svg",
+      "source": "devicon",
+      "upstreamPath": "icons/rust/rust-original.svg",
+      "sha256": "16c6c6a98e990944fc5e1cc64cc8fc7b8be3a662ec4ee7951b7995d2e52f5e12",
+      "bytes": 5897,
+      "viewBox": "0 0 128 128"
+    },
+    "linux": {
+      "file": "linux.svg",
+      "source": "devicon",
+      "upstreamPath": "icons/linux/linux-plain.svg",
+      "sha256": "f262932ac85eed81a79b47184b52210c83d6edb09408f50245ef285435f86f8b",
+      "bytes": 2824,
+      "viewBox": "0 0 128 128"
+    },
+    "docker": {
+      "file": "docker.svg",
+      "source": "devicon",
+      "upstreamPath": "icons/docker/docker-original.svg",
+      "sha256": "3fd830ea69431ed7a0b8d068cd5b34ad3f00a1a78195d50f13ff56713f2462e1",
+      "bytes": 4452,
+      "viewBox": "0 0 128 128"
+    },
+    "podman": {
+      "file": "podman.svg",
+      "source": "devicon",
+      "upstreamPath": "icons/podman/podman-original.svg",
+      "sha256": "d5405e720d60316462b27597ff396bf138286b39cda4fa7095bcc450c96819b7",
+      "bytes": 16320,
+      "viewBox": "0 0 128 128"
+    },
+    "githubactions": {
+      "file": "githubactions.svg",
+      "source": "devicon",
+      "upstreamPath": "icons/githubactions/githubactions-original.svg",
+      "sha256": "3a2524052ccf301d1a239f20cfef98d655e060c51cc29c5e94c867913899a47e",
+      "bytes": 2854,
+      "viewBox": "0 0 128 128"
+    },
+    "git": {
+      "file": "git.svg",
+      "source": "devicon",
+      "upstreamPath": "icons/git/git-original.svg",
+      "sha256": "717a57ea97bf7e86de721dab3e68afac66332a10676d5c9abce4ae6a5a9c9983",
+      "bytes": 778,
+      "viewBox": "0 0 128 128"
+    },
+    "github": {
+      "file": "github.svg",
+      "source": "devicon",
+      "upstreamPath": "icons/github/github-original.svg",
+      "sha256": "45262793de6292206a895ed63593cdb1eaed82074173f7f4b5bdb3e427ca805a",
+      "bytes": 1866,
+      "viewBox": "0 0 128 128"
+    },
+    "vscode": {
+      "file": "vscode.svg",
+      "source": "devicon",
+      "upstreamPath": "icons/vscode/vscode-original.svg",
+      "sha256": "503d580c442a7071aae180d9b4766e312e4600bf0e9d842b30f56d0e614eceb8",
+      "bytes": 3404,
+      "viewBox": "0 0 128 128"
+    },
+    "gcp": {
+      "file": "gcp.svg",
+      "source": "devicon",
+      "upstreamPath": "icons/googlecloud/googlecloud-original.svg",
+      "sha256": "1615b3e53228faa14378f1abb2b78e5f6c3f0ec562bc37db3efde885714e6c2f",
+      "bytes": 782,
+      "viewBox": "0 0 128 128"
+    },
+    "azure": {
+      "file": "azure.svg",
+      "source": "devicon",
+      "upstreamPath": "icons/azure/azure-original.svg",
+      "sha256": "7923db83e3f9755bd412241a683fa996fb7a9d0259b5084de449e6be92f7ca20",
+      "bytes": 1713,
+      "viewBox": "0 0 128 128"
+    },
+    "kubernetes": {
+      "file": "kubernetes.svg",
+      "source": "devicon",
+      "upstreamPath": "icons/kubernetes/kubernetes-original.svg",
+      "sha256": "fb31e4163238978201cfde0601728ee5168b74e476c32c37739bed626fa281ae",
+      "bytes": 8951,
+      "viewBox": "0 0 128 128"
+    },
+    "terraform": {
+      "file": "terraform.svg",
+      "source": "devicon",
+      "upstreamPath": "icons/terraform/terraform-original.svg",
+      "sha256": "0be6427291ae47f057b75f9010dffd6f58a40f0c83c43606ff68851cef1621dc",
+      "bytes": 376,
+      "viewBox": "0 0 128 128"
+    },
+    "mongodb": {
+      "file": "mongodb.svg",
+      "source": "devicon",
+      "upstreamPath": "icons/mongodb/mongodb-original.svg",
+      "sha256": "d9f2bf7041264f4747e9969fb82ede0199c0ac97dfa8632aa0687d702ec05f7b",
+      "bytes": 5611,
+      "viewBox": "0 0 128 128"
+    },
+    "claude": {
+      "file": "claude.svg",
+      "source": "lobe",
+      "upstreamPath": "packages/static-svg/icons/claude-color.svg",
+      "sha256": "a3101f3047a119aa11825ad9369510f0c472428c8c52d420e31bc62db44a8364",
+      "bytes": 1696,
+      "viewBox": "0 0 24 24"
+    },
+    "gemini": {
+      "file": "gemini.svg",
+      "source": "lobe",
+      "upstreamPath": "packages/static-svg/icons/gemini-color.svg",
+      "sha256": "8ab0a9bafec11f7e69bcb9fc4ffd8f1bc927d1ddcbbb6ff36dee5ae8b5a9d602",
+      "bytes": 2836,
+      "viewBox": "0 0 24 24"
+    },
+    "openai": {
+      "file": "openai.svg",
+      "source": "lobe",
+      "upstreamPath": "packages/static-svg/icons/openai.svg",
+      "sha256": "a595df6b423920c67a7f8f73c063e4bfb72d415948097b6cac063a2366bb5186",
+      "bytes": 1687,
+      "viewBox": "0 0 24 24"
+    },
+    "wireshark": {
+      "file": "wireshark.svg",
+      "source": "simple",
+      "upstreamPath": "icons/wireshark.svg",
+      "sha256": "9e8004c9afb3b98f8b4ecd4ad69d19b9af62258b496c262fafb36a51e7c5bd81",
+      "bytes": 671,
+      "viewBox": "0 0 24 24"
+    },
+    "aws": {
+      "file": "aws.svg",
+      "source": "devicon",
+      "upstreamPath": "icons/amazonwebservices/amazonwebservices-original.svg",
+      "sha256": "5b4d8371d79a5c0d3a27ea4e929f772e68d47f7d267496bf9211d5f60fcf8084",
+      "bytes": 3743,
+      "viewBox": "0 0 128 128"
+    }
+  }
+}
